@@ -27,8 +27,9 @@ module.exports = function (data, opts) {
 
         var i, out;
         if (Array.isArray(node)) {
+            var length = node.length;
             out = '[';
-            for (i = 0; i < node.length; i++) {
+            for (i = 0; i < length; i++) {
                 if (i) out += ',';
                 out += stringify(node[i]) || 'null';
             }
